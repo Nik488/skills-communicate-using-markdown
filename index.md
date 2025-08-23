@@ -15,3 +15,6 @@ var myVar = "Hello, world!";
 ``` go
 func (a *App) checkForLogoFile()
 ```
+- [ ] Turn on GitHub Pages
+- [ ] Outline my portfolio
+- [ ] Introduce myself to the world
